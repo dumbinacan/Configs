@@ -46,7 +46,7 @@ Include /Users/marco/.colima/ssh_config
 
 # bluesky
     Host bluesky
-    Hostname 10.10.12.14
+    Hostname 10.10.12.105
     User root
     IdentityFile ~/.ssh/keys/ourbeefyserver/bluesky
 
