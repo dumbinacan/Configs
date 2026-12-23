@@ -64,7 +64,7 @@ Include /Users/marco/.colima/ssh_config
 
 # jellyfin
     Host jellyfin
-    Hostname 10.10.12.25
+    Hostname 10.10.12.107
     User marco
     IdentityFile ~/.ssh/keys/ourbeefyserver/jellyfin
 
@@ -103,6 +103,13 @@ Include /Users/marco/.colima/ssh_config
     Hostname 10.10.12.15
     User root
     IdentityFile ~/.ssh/keys/ourbeefyserver/storageb-in
+
+# openclaw
+    Host openclaw
+    HostName 10.10.12.254
+    User marco
+    IdentityFile ~/.ssh/keys/ourbeefyserver/openclaw
+    IdentitiesOnly yes
 
 # OpenSpeedtest - speedtest client
     Host openspeedtest
