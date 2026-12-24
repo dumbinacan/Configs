@@ -65,7 +65,7 @@ Include /Users/marco/.colima/ssh_config
 # jellyfin
     Host jellyfin
     Hostname 10.10.12.107
-    User marco
+    User root
     IdentityFile ~/.ssh/keys/ourbeefyserver/jellyfin
 
 # invidious
@@ -100,7 +100,7 @@ Include /Users/marco/.colima/ssh_config
 
 # nextcloud
     Host storageb-in
-    Hostname 10.10.12.15
+    Hostname 10.10.12.102
     User root
     IdentityFile ~/.ssh/keys/ourbeefyserver/storageb-in
 
